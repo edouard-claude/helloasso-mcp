@@ -14,6 +14,8 @@ memberships, tickets, donations, payments, refunds, checkouts — in front of an
 [![CI](https://github.com/edouard-claude/helloasso-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/edouard-claude/helloasso-mcp/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/edouard-claude/helloasso-mcp?color=49D38A)](https://github.com/edouard-claude/helloasso-mcp/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.edouard--claude%2Fhelloasso--mcp-8A63D2)](https://registry.modelcontextprotocol.io/v0/servers?search=helloasso)
+[![Glama](https://glama.ai/mcp/servers/edouard-claude/helloasso-mcp/badges/score.svg)](https://glama.ai/mcp/servers/edouard-claude/helloasso-mcp)
 [![Stars](https://img.shields.io/github/stars/edouard-claude/helloasso-mcp?style=flat&logo=github&color=f5c518)](https://github.com/edouard-claude/helloasso-mcp/stargazers)
 
 🇫🇷 *Serveur MCP pour HelloAsso : adhérents, billetterie, dons, paiements et remboursements,
@@ -86,7 +88,7 @@ check it against its `.sha256`, and put `mcp-helloasso` on your `PATH`:
 ```bash
 # macOS on Apple silicon; swap the target for x86_64-apple-darwin,
 # x86_64-unknown-linux-gnu or aarch64-unknown-linux-gnu
-V=v0.1.0 T=aarch64-apple-darwin
+V=v0.1.1 T=aarch64-apple-darwin
 curl -LO https://github.com/edouard-claude/helloasso-mcp/releases/download/$V/mcp-helloasso-$V-$T.tar.gz
 tar xzf mcp-helloasso-$V-$T.tar.gz
 sudo mv mcp-helloasso-$V-$T/mcp-helloasso /usr/local/bin/
@@ -124,6 +126,10 @@ docker run --rm -i \
 ```
 
 Or build it yourself with `docker build -t mcp-helloasso .`.
+
+The server is listed in the [official MCP registry](https://registry.modelcontextprotocol.io) as
+`io.github.edouard-claude/helloasso-mcp`, so registry-aware clients offer it directly
+with the variables to fill in.
 
 The image runs unprivileged and speaks stdio by default; add `--http` for the HTTP
 transport. See [Run it over HTTP instead](#run-it-over-http-instead).

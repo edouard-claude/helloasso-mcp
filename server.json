@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.edouard-claude/helloasso-mcp",
+  "title": "HelloAsso",
+  "description": "HelloAsso for associations: members, tickets, donations, payments, refunds, checkouts.",
+  "version": "0.1.1",
+  "repository": {
+    "url": "https://github.com/edouard-claude/helloasso-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/edouard-claude/helloasso-mcp",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/edouard-claude/helloasso-mcp:0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "HELLOASSO_CLIENT_ID",
+          "description": "API client id (back office: My account, Integrations and API)",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "HELLOASSO_CLIENT_SECRET",
+          "description": "API client secret",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "HELLOASSO_ORGANIZATION",
+          "description": "Organization slug tools default to (found automatically for an association client)",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "HELLOASSO_READ_ONLY",
+          "description": "1 to withhold every write tool (refunds, cancellations, checkouts)",
+          "default": "0",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "HELLOASSO_ENVIRONMENT",
+          "description": "production or sandbox",
+          "default": "production",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

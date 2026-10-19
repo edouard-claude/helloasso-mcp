@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-10-19
+
+### Added
+
+- Listed in the official MCP registry as `io.github.edouard-claude/helloasso-mcp`.
+- The Docker image is multi-arch (amd64 and arm64) and tagged with the bare
+  version as well (`0.1.1`).
+
 ## [0.1.0] - 2026-10-01
 
 First release: the whole HelloAsso v5 API as an MCP server.
